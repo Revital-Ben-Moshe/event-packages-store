@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Assistant:wght@300;400;600;700&display=swap");
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --gold: #e2c088;
+  --gold-deep: #b8894a;
+  --cream: #fbf5ee;
+  --plum: #3a2436;
+  --mauve: #8e5a7a;
+  --blush: #f3dbe2;
+}
+html, body { overflow: hidden; }
+body {
+  direction: rtl;
+  font-family: "Assistant", sans-serif;
+  color: #fff;
+  background: var(--plum);
+  position: relative;
+}
+.serif { font-family: "Frank Ruhl Libre", serif; }
+.photo { position: absolute; inset: 0; background-size: cover; background-position: center; }
+.shade { position: absolute; inset: 0; }
+.brand {
+  font-family: "Frank Ruhl Libre", serif; font-weight: 500;
+  letter-spacing: 1px; color: #fff;
+}
+.brand::before, .brand::after { content: "✦"; color: var(--gold); font-size: 0.6em; margin: 0 14px; vertical-align: middle; }
+.kicker {
+  font-weight: 600; letter-spacing: 0.5px; color: var(--gold);
+  text-transform: uppercase;
+}
+.rule { height: 2px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+.frame {
+  position: absolute; inset: 34px; border: 1.5px solid rgba(226, 192, 136, 0.55);
+  border-radius: 6px; pointer-events: none;
+}

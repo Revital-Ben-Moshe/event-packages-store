@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="kit.css">
+<style>
+html, body { width: 1080px; height: 1920px; }
+.photo { background-image: url("img/wedding-hall.webp"); filter: blur(14px) brightness(.8); transform: scale(1.1); }
+.shade { background: linear-gradient(180deg, rgba(30,15,28,.55) 0%, rgba(30,15,28,.25) 45%, rgba(30,15,28,.75) 100%); }
+.brand { position: absolute; top: 210px; width: 100%; text-align: center; font-size: 44px; }
+h1 { position: absolute; top: 280px; width: 100%; text-align: center; font-family: "Frank Ruhl Libre", serif; font-weight: 900; font-size: 180px; text-shadow: 0 6px 30px rgba(0,0,0,.4); }
+.card { position: absolute; top: 560px; left: 50%; transform: translateX(-50%); width: 880px; height: 700px; border-radius: 14px; background: url("img/mitzvah-hall.webp") 55% 30% / cover; box-shadow: 0 30px 70px rgba(0,0,0,.45); }
+.card::after { content: ""; position: absolute; inset: 16px; border: 1.5px solid rgba(226,192,136,.8); border-radius: 8px; }
+.low { position: absolute; top: 1330px; width: 100%; text-align: center; }
+.low p { font-size: 50px; font-weight: 300; line-height: 1.35; }
+.sticker { margin: 46px auto 0; width: max-content; background: #fff; color: var(--plum); border-radius: 18px; padding: 24px 56px; font-size: 46px; font-weight: 700; box-shadow: 0 14px 40px rgba(0,0,0,.3); transform: rotate(-2deg); }
+.sticker b { color: var(--gold-deep); }
+</style></head><body>
+<div class="photo"></div><div class="shade"></div>
+<div class="brand">חגיגה בקופסה</div>
+<h1>פתחנו!</h1>
+<div class="card"></div>
+<div class="low">
+  <p>החנות האונליין שלנו באוויר.<br>בוחרים חבילה בכמה קליקים.</p>
+  <div class="sticker"><b>↖</b> לחנות</div>
+</div>
+</body></html>

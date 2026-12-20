@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="kit.css">
+<style>
+html, body { width: 1080px; height: 1350px; }
+body { background: var(--cream); color: var(--plum); }
+.pic { position: absolute; top: 0; right: 0; left: 0; height: 760px; background: url("img/aliyah.webp") center 35% / cover; }
+.pic::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(251,245,238,0) 70%, var(--cream) 100%); }
+.tag { position: absolute; top: 60px; right: 60px; background: rgba(251,245,238,.92); color: var(--plum); padding: 14px 30px; border-radius: 999px; font-family: "Frank Ruhl Libre", serif; font-size: 28px; font-weight: 500; }
+.body { position: absolute; top: 740px; right: 90px; left: 90px; text-align: center; }
+.kicker { color: var(--gold-deep); font-size: 30px; }
+h1 { font-family: "Frank Ruhl Libre", serif; font-weight: 700; font-size: 84px; line-height: 1.05; margin: 16px 0 44px; }
+.items { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 22px; }
+.items div { border: 1.5px solid #e6d3c0; border-radius: 999px; padding: 18px 0; font-size: 31px; font-weight: 600; background: #fff; }
+.foot { position: absolute; bottom: 70px; width: 100%; text-align: center; font-size: 30px; color: var(--mauve); font-weight: 600; }
+</style></head><body>
+<div class="pic"></div>
+<div class="tag">חגיגה בקופסה</div>
+<div class="body">
+  <div class="kicker">בר מצווה מתקרבת?</div>
+  <h1>כל מה שצריך לאירוע,<br>בקופסה אחת</h1>
+  <div class="items"><div>הזמנה</div><div>שלט כניסה</div><div>מתוקים</div><div>מחברת ברכות</div><div>מזכרות</div><div>מדבקות</div></div>
+</div>
+<div class="foot">הכול ממותג בשם של חתן השמחה · הקישור בביו</div>
+</body></html>

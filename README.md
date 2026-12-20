@@ -17,7 +17,7 @@
 | | |
 |---|---|
 | **Client** | Small business selling branded event packages |
-| **My role** | Design, development, database and deployment |
+| **My role** | Design, development, database, deployment and social media launch kit |
 | **Live site** | [simcha-store.netlify.app](https://simcha-store.netlify.app/) |
 | **Status** | Live |
 
@@ -55,6 +55,15 @@ flowchart LR
 - The business **sells online 24/7** with its own branded store
 - The owner **updates prices and products alone**, with no developer
 - **Orders cannot be underpriced** by tampering with the browser
+- **Ready for launch on social media** from day one, with a consistent brand
+
+## Social media launch kit
+
+The business had no Instagram or Facebook presence yet, so the store shipped with a **ready-to-post launch kit** in the store's own visual language: four 4:5 feed posts built from the store's event photography, two 9:16 stories, Hebrew captions, hashtags and a two-week posting schedule. Every design is built from HTML and CSS, so the owner can change the text and export again without design software.
+
+<p align="center"><img src="social-kit/preview.png" alt="Social media launch kit: four feed posts and two stories" width="90%"></p>
+
+[See the full kit, captions and schedule](social-kit/README.md)
 
 ## Tech stack
 

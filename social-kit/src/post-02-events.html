@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="kit.css">
+<style>
+html, body { width: 1080px; height: 1350px; }
+body { background: var(--cream); color: var(--plum); }
+.head { position: absolute; top: 70px; width: 100%; text-align: center; }
+.brand { color: var(--plum); font-size: 30px; }
+h1 { font-family: "Frank Ruhl Libre", serif; font-weight: 700; font-size: 92px; line-height: 1.05; margin-top: 16px; }
+h1 em { font-style: normal; color: var(--gold-deep); }
+.grid { position: absolute; top: 262px; right: 60px; left: 60px; bottom: 130px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 18px; }
+.t { position: relative; border-radius: 10px; overflow: hidden; background-size: cover; background-position: center; }
+.t::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,15,28,0) 45%, rgba(30,15,28,.82) 100%); }
+.t span { position: absolute; z-index: 1; bottom: 26px; right: 30px; left: 30px; color: #fff; font-family: "Frank Ruhl Libre", serif; font-size: 50px; font-weight: 700; }
+.t small { display: block; font-family: "Assistant", sans-serif; font-size: 25px; font-weight: 400; color: #f3e3ea; margin-top: 4px; }
+.a { background-image: url("img/mitzvah-hall.webp"); background-position: 55% 30%; }
+.b { background-image: url("img/wedding.webp"); background-position: center 30%; }
+.c { background-image: url("img/birthday.webp"); background-position: 30% center; }
+.d { background-image: url("img/corporate.webp"); }
+.foot { position: absolute; bottom: 50px; width: 100%; text-align: center; font-size: 30px; }
+.foot b { color: var(--gold-deep); font-weight: 700; letter-spacing: 2px; }
+</style></head><body>
+<div class="head"><div class="brand">חגיגה בקופסה</div><h1>לכל שמחה <em>יש קופסה</em></h1></div>
+<div class="grid">
+  <div class="t a"><span>בר / בת מצווה<small>באולם · עלייה לתורה · שבת חתן</small></span></div>
+  <div class="t b"><span>חתונה<small>אולם · שבת חתן · מסיבת רווקות</small></span></div>
+  <div class="t c"><span>ימי הולדת<small>עוד שנה מתוקה</small></span></div>
+  <div class="t d"><span>חברות וארגונים<small>פינוק אישי לכל אורח</small></span></div>
+</div>
+<div class="foot"><b>בסיס · פרימיום · יוקרתית</b> &nbsp;·&nbsp; אותם פריטים, בכמות שמתאימה לאירוע</div>
+</body></html>
