@@ -17,7 +17,7 @@
 | | |
 |---|---|
 | **Client** | Small business selling branded event packages |
-| **My role** | Design, development, database, deployment and social media launch kit |
+| **My role** | Design, development, database, deployment and marketing automation |
 | **Live site** | [simcha-store.netlify.app](https://simcha-store.netlify.app/) |
 | **Status** | Live |
 
@@ -55,19 +55,37 @@ flowchart LR
 - The business **sells online 24/7** with its own branded store
 - The owner **updates prices and products alone**, with no developer
 - **Orders cannot be underpriced** by tampering with the browser
-- **Ready for launch on social media** from day one, with a consistent brand
+- **Marketing on autopilot:** posts are designed, written and scheduled in one flow, ready to publish to Instagram and Facebook
 
-## Social media launch kit
+## Marketing automation: from post design to Instagram and Facebook
 
-The business had no Instagram or Facebook presence yet, so the store shipped with a **ready-to-post launch kit** in the store's own visual language: four 4:5 feed posts built from the store's event photography, two 9:16 stories, Hebrew captions, hashtags and a two-week posting schedule. Every design is built from HTML and CSS, so the owner can change the text and export again without design software.
+The business had no social media presence yet. The marketing workflow takes a post from idea to publishing in one flow, in the store's own visual language and built from its event photography.
 
-<p align="center"><img src="social-kit/preview.png" alt="Social media launch kit: four feed posts and two stories" width="90%"></p>
+```mermaid
+flowchart LR
+    I[Idea or<br/>campaign brief] --> D[Post design<br/>store photos + brand]
+    D --> T[Hebrew caption<br/>+ hashtags]
+    T --> A{Owner<br/>approval}
+    A --> S[Posting<br/>schedule]
+    S --> M[Make scenario]
+    M --> IG[Instagram<br/>Business]
+    M --> FB[Facebook<br/>Page]
+```
 
-[See the full kit, captions and schedule](social-kit/README.md)
+| Stage | What it does | Status |
+|---|---|---|
+| **Post design** | Feed posts (4:5) and stories (9:16) generated from HTML templates with the store's photos and brand | Done |
+| **Copy** | Hebrew captions, calls to action and hashtags for every post | Done |
+| **Schedule** | Two-week launch calendar with posting times | Done |
+| **Automatic publishing** | A Make scenario publishes the approved post to Instagram and Facebook at the scheduled time, through the Meta Graph API | Ready to connect once the business opens its Instagram Business account and Facebook Page |
+
+<p align="center"><img src="social-kit/preview.png" alt="Launch kit: four feed posts and two stories" width="90%"></p>
+
+[See the launch kit, captions and schedule](social-kit/README.md)
 
 ## Tech stack
 
-HTML · CSS · JavaScript · Supabase (PostgreSQL, Auth, Row Level Security, Edge Functions) · Netlify (hosting and scheduled functions)
+HTML · CSS · JavaScript · Supabase (PostgreSQL, Auth, Row Level Security, Edge Functions) · Netlify (hosting and scheduled functions) · Make · Meta Graph API (Instagram, Facebook)
 
 ---
 
