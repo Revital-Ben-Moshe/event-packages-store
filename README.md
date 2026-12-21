@@ -12,11 +12,91 @@
 
 <p align="center"><img src="screenshots/storefront.png" alt="Storefront home page" width="90%"></p>
 
+<p align="center"><a href="#he"><b>עברית</b></a> · <a href="#english"><b>English</b></a></p>
+
+<a id="he"></a>
 <div dir="rtl">
 
-**🇮🇱 בעברית:** חנות אונליין לעסק שמוכר חבילות לאירועים. ההזמנות והמחירים נוהלו ידנית ולא הייתה חנות. היום יש חנות בעברית שמותאמת לנייד, עגלה והזמנה, וממשק ניהול שבו בעלת העסק מעדכנת מוצרים ומחירים בלי קוד. נוסף לזה נבנה תהליך שיווק אוטומטי: מעיצוב הפוסט בשפה של העסק, דרך כיתוב בעברית ואישור, ועד פרסום מתוזמן באינסטגרם ובפייסבוק. האתר באוויר.
+## בקצרה
+
+| | |
+|---|---|
+| **הלקוח** | עסק קטן שמוכר חבילות ממותגות לאירועים |
+| **התפקיד שלי** | עיצוב, פיתוח, מסד נתונים, העלאה לאוויר ואוטומציה שיווקית |
+| **האתר** | [simcha-store.netlify.app](https://simcha-store.netlify.app/) |
+| **סטטוס** | החנות באוויר. הפרסום האוטומטי ברשתות ממתין לחיבור חשבונות Meta של העסק |
+
+## האתגר העסקי
+
+העסק מוכר חבילות מותאמות אישית לאירועים. ההזמנות, המחירים ואפשרויות המוצר נוהלו ידנית, ולא הייתה חנות אונליין שבה לקוחות בוחרים חבילה ומזמינים בעצמם.
+
+## הפתרון
+
+חנות אונליין בעברית שמותאמת לנייד, עם חבילות לאירועים ומוצרים בודדים, עגלה ותהליך הזמנה, ו**ממשק ניהול** שבו בעלת העסק מנהלת את הקטלוג, המחירים וההזמנות בלי לגעת בקוד.
+
+## יכולות מרכזיות
+
+- **חנות:** חבילות לפי סוג אירוע, מוצרים בודדים, עגלה וטופס הזמנה, ועמוד "איך זה עובד"
+- **ממשק ניהול:** בעלת העסק מעדכנת מוצרים ומחירים ועוקבת אחרי ההזמנות
+- **בדיקת מחיר בצד השרת:** לפני כל הזמנה חדשה מסד הנתונים מחשב מחדש את המחיר מהמחירון השמור ומתעלם מהמחיר שהדפדפן שלח. הזמנה עם פער נשמרת במחיר הנכון ומסומנת לבעלת העסק
+- **אבטחה:** הרשאות ברמת השורה בכל טבלה, רשימת מנהלים מורשים, והרשמה פתוחה חסומה
+- **הזמנת מנהלים** דרך פונקציה בענן
+- **משימה מתוזמנת** ששומרת על מסד הנתונים החינמי פעיל
+
+## איך זה עובד
+
+```mermaid
+flowchart LR
+    A[לקוח<br/>בחנות] --> B[(Supabase<br/>PostgreSQL)]
+    B --> G{בדיקת מחיר<br/>בצד השרת}
+    G --> O[הזמנה נשמרת<br/>במחיר הנכון]
+    O --> D[ממשק ניהול<br/>בעלת העסק]
+    D -->|מוצרים ומחירים| B
+    N[Netlify<br/>אחסון + משימה מתוזמנת] --> A
+```
+
+## הערך העסקי
+
+- העסק **מוכר אונליין 24/7** בחנות ממותגת משלו
+- בעלת העסק **מעדכנת מחירים ומוצרים לבד**, בלי מפתח
+- **אי אפשר להזמין במחיר נמוך** על ידי שינוי בדפדפן
+- **שיווק בתהליך אחד:** הפוסטים מעוצבים, נכתבים ומתוזמנים במקום אחד. הפרסום האוטומטי לאינסטגרם ולפייסבוק מוכן, ויופעל אחרי שחשבונות העסק יחוברו ל-Meta
+
+## אוטומציה שיווקית: מעיצוב הפוסט ועד אינסטגרם ופייסבוק
+
+לעסק עוד לא הייתה נוכחות ברשתות. תהליך השיווק לוקח פוסט מרעיון ועד פרסום בתהליך אחד, בשפה החזותית של החנות ומתוך צילומי האירועים שלה.
+
+```mermaid
+flowchart LR
+    I[רעיון או<br/>תדריך קמפיין] --> D[עיצוב פוסט<br/>תמונות החנות + מיתוג]
+    D --> T[כיתוב בעברית<br/>+ האשטגים]
+    T --> A{אישור<br/>בעלת העסק}
+    A --> S[לוח<br/>פרסום]
+    S --> M[תרחיש Make]
+    M --> IG[אינסטגרם<br/>עסקי]
+    M --> FB[עמוד<br/>פייסבוק]
+```
+
+| שלב | מה הוא עושה | סטטוס |
+|---|---|---|
+| **עיצוב פוסטים** | פוסטים לפיד (4:5) וסטוריז (9:16) שנוצרים מתבניות HTML עם התמונות והמיתוג של החנות | הושלם |
+| **כיתוב** | כיתובים בעברית, קריאות לפעולה והאשטגים לכל פוסט | הושלם |
+| **לוח פרסום** | לוח השקה לשבועיים עם שעות פרסום | הושלם |
+| **פרסום אוטומטי** | תרחיש Make מפרסם את הפוסט המאושר באינסטגרם ובפייסבוק בשעה שנקבעה, דרך Meta Graph API | מוכן לחיבור ברגע שהעסק יפתח חשבון אינסטגרם עסקי ועמוד פייסבוק |
+
+<p align="center"><img src="social-kit/preview.png" alt="ערכת השקה: ארבעה פוסטים ושני סטוריז" width="90%"></p>
+
+[לערכת ההשקה, הכיתובים ולוח הפרסום](social-kit/README.md)
+
+## טכנולוגיות
+
+HTML · CSS · JavaScript · Supabase (PostgreSQL, Auth, Row Level Security, Edge Functions) · Netlify (אחסון ופונקציות מתוזמנות) · Make · Meta Graph API (Instagram, Facebook)
 
 </div>
+
+---
+
+<a id="english"></a>
 
 ## At a glance
 
@@ -25,7 +105,7 @@
 | **Client** | Small business selling branded event packages |
 | **My role** | Design, development, database, deployment and marketing automation |
 | **Live site** | [simcha-store.netlify.app](https://simcha-store.netlify.app/) |
-| **Status** | Live |
+| **Status** | Store live. Automatic social publishing waits for the business's Meta accounts to be connected |
 
 ## The business challenge
 
@@ -61,7 +141,7 @@ flowchart LR
 - The business **sells online 24/7** with its own branded store
 - The owner **updates prices and products alone**, with no developer
 - **Orders cannot be underpriced** by tampering with the browser
-- **Marketing on autopilot:** posts are designed, written and scheduled in one flow, ready to publish to Instagram and Facebook
+- **Marketing in one flow:** posts are designed, written and scheduled in one place. Automatic publishing to Instagram and Facebook is ready and starts once the business's accounts are connected to Meta
 
 ## Marketing automation: from post design to Instagram and Facebook
 
